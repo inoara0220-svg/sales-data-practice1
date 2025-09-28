@@ -1,0 +1,15 @@
+1. Select all Pokémon that are Fire type.
+2. Show only the columns Name, HP, and Speed .
+3. Find all Pokémon with HP greater than 100.
+4. Count how many Pokémon are Legendary.
+5. Sort the Pokémon by Attack in descending order.
+6. Find the average Attack of all Pokémon.
+7. Group Pokémon by Type 1 and calculate the mean Defense.
+8. Which Pokémon has the highest Speed?
+9. Count how many Pokémon are in each Generation .
+10. Replace all "Fire" types in Type 1 with "Flamer".
+11. Create a new column Total that adds all the stats (HP + Attack + ... + Speed).
+12. Find the top 10 strongest Pokémon based on Total.
+13. Compare the average stats between Legendary and non-Legendary Pokémon.
+14. Find Pokémon that have two types (both Type 1 and Type 2 not null).
+15. Save only Generation 1 Pokémon into a new csv file.
